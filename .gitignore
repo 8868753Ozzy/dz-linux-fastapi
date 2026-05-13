@@ -1,0 +1,30 @@
+# Виртуальное окружение
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Логи
+logs/*.log
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Временные файлы
+*.txt
+!requirements.txt  # исключаем requirements.txt из этого правила
+
+# Переменные окружения
+.env
+.env.local
