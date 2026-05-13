@@ -28,3 +28,4 @@ logs/*.log
 # Переменные окружения
 .env
 .env.local
+*.zip
